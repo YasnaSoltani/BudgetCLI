@@ -1,8 +1,0 @@
-pandas
-matplotlib
-seaborn
-questionary
-colorama
-babel
-tabulate
-
