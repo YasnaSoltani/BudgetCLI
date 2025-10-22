@@ -1,3 +1,5 @@
+> ⚠️ This program must be run from a terminal that supports interactive input (cmd, PowerShell, or Linux/macOS Terminal).
+
 pandas
 matplotlib
 seaborn
@@ -5,4 +7,5 @@ questionary
 colorama
 babel
 tabulate
+
 
