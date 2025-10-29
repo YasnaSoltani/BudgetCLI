@@ -679,4 +679,5 @@ def compare_months(year=None):
     plt.show()
 
 
-main_menu()
+if __name__ == "__main__":
+    main_menu()
